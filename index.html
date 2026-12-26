@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#070808">
+  <meta name="description" content="纸世六纪——一个由纸构成的原创世界观：六相轮回、四族共生，万物由纸生，亦终将回归为纸。">
+  <title>纸世六纪 · 原创纸世世界观档案</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div class="grain" aria-hidden="true"></div>
+  <canvas id="dust" class="dust" aria-hidden="true"></canvas>
+  <div class="cursor" id="cursor" aria-hidden="true"><span></span></div>
+
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#top" aria-label="纸世六纪首页">
+      <span class="brand-seal">纸</span>
+      <span class="brand-copy">纸世六纪<small>THE SIX PAPER AGES</small></span>
+    </a>
+    <nav class="desktop-nav" aria-label="主导航">
+      <a href="#world"><i>01</i>世界</a>
+      <a href="#scenes"><i>02</i>境域</a>
+      <a href="#characters"><i>03</i>生民</a>
+      <a href="#film"><i>04</i>影像</a>
+      <a href="#contact"><i>05</i>启封</a>
+    </nav>
+    <button class="menu-button" id="menuButton" type="button" aria-expanded="false" aria-controls="mobileMenu">
+      <span>目录</span><i></i><i></i>
+    </button>
+  </header>
+
+  <div class="scroll-line" aria-hidden="true"><span id="scrollProgress"></span></div>
+
+  <aside class="chapter-rail" aria-label="章节导航">
+    <span>卷宗 / ARCHIVE 06</span>
+    <div class="rail-dots">
+      <a class="active" href="#top" aria-label="序章"><i></i><b>序</b></a>
+      <a href="#world" aria-label="世界架构"><i></i><b>一</b></a>
+      <a href="#scenes" aria-label="场景设计"><i></i><b>二</b></a>
+      <a href="#characters" aria-label="角色设计"><i></i><b>三</b></a>
+      <a href="#film" aria-label="宣传视频"><i></i><b>四</b></a>
+      <a href="#contact" aria-label="终章"><i></i><b>终</b></a>
+    </div>
+  </aside>
+
+  <div class="mobile-menu" id="mobileMenu" hidden>
+    <div class="mobile-menu-inner">
+      <p class="overline">卷宗目录 / CONTENTS</p>
+      <nav aria-label="移动端导航">
+        <a href="#world"><span>01</span>世界架构<small>WORLD SYSTEM</small></a>
+        <a href="#scenes"><span>02</span>四族境域<small>FOUR REALMS</small></a>
+        <a href="#characters"><span>03</span>纸上生民<small>PAPER BEINGS</small></a>
+        <a href="#film"><span>04</span>概念影像<small>CONCEPT FILM</small></a>
+        <a href="#contact"><span>05</span>启封终章<small>THE VOID</small></a>
+      </nav>
+      <p class="mobile-motto">万物由纸生，亦终将回归为纸。</p>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="hero" id="top" aria-label="序章：纸世六纪">
+      <div class="hero-art" aria-hidden="true"></div>
+      <div class="hero-veil" aria-hidden="true"></div>
+      <div class="hero-red-glow" aria-hidden="true"></div>
+
+      <svg class="hero-mandala" viewBox="0 0 900 900" aria-hidden="true">
+        <defs>
+          <path id="petal" d="M450 450C401 356 411 212 450 115C489 212 499 356 450 450Z"></path>
+          <path id="eye" d="M450 338C497 388 524 426 450 486C376 426 403 388 450 338Z"></path>
+        </defs>
+        <g class="mandala-rotor">
+          <circle cx="450" cy="450" r="368"></circle>
+          <circle cx="450" cy="450" r="350" stroke-dasharray="2 11"></circle>
+          <circle cx="450" cy="450" r="300"></circle>
+          <circle cx="450" cy="450" r="246" stroke-dasharray="18 7 3 7"></circle>
+          <circle cx="450" cy="450" r="166"></circle>
+          <g>
+            <use href="#petal"></use><use href="#petal" transform="rotate(30 450 450)"></use>
+            <use href="#petal" transform="rotate(60 450 450)"></use><use href="#petal" transform="rotate(90 450 450)"></use>
+            <use href="#petal" transform="rotate(120 450 450)"></use><use href="#petal" transform="rotate(150 450 450)"></use>
+            <use href="#petal" transform="rotate(180 450 450)"></use><use href="#petal" transform="rotate(210 450 450)"></use>
+            <use href="#petal" transform="rotate(240 450 450)"></use><use href="#petal" transform="rotate(270 450 450)"></use>
+            <use href="#petal" transform="rotate(300 450 450)"></use><use href="#petal" transform="rotate(330 450 450)"></use>
+          </g>
+          <g class="mandala-ticks">
+            <path d="M450 28V96M450 804V872M28 450H96M804 450H872"></path>
+            <path d="M152 152L200 200M700 700L748 748M748 152L700 200M200 700L152 748"></path>
+          </g>
+          <use href="#eye" transform="rotate(0 450 450)"></use>
+          <use href="#eye" transform="rotate(60 450 450)"></use>
+          <use href="#eye" transform="rotate(120 450 450)"></use>
+          <use href="#eye" transform="rotate(180 450 450)"></use>
+          <use href="#eye" transform="rotate(240 450 450)"></use>
+          <use href="#eye" transform="rotate(300 450 450)"></use>
+          <circle cx="450" cy="450" r="18"></circle>
+          <circle cx="450" cy="450" r="5" fill="currentColor"></circle>
+        </g>
+      </svg>
+
+      <div class="hero-copy">
+        <div class="hero-meta reveal">
+          <span>原创纸世世界观 · 学生设计作品</span>
+          <span>卷宗编号 06 / 六相轮回</span>
+        </div>
+
+        <div class="hero-title-stage">
+          <span class="hero-ghost" aria-hidden="true">陸</span>
+          <h1 class="hero-title" aria-label="纸世六纪">
+            <span>纸</span><span>世</span><span>六</span><span>纪</span>
+          </h1>
+          <svg class="hero-arc" viewBox="0 0 900 260" aria-hidden="true">
+            <path id="arcPath" d="M135 236C215 290 685 290 765 236"></path>
+            <text><textPath href="#arcPath" startOffset="50%" text-anchor="middle">SIX PHASES · ONE FRAGILE WORLD</textPath></text>
+          </svg>
+        </div>
+
+        <div class="hero-foot reveal">
+          <p class="hero-lead">一个由「纸」构成的有机生态圈——万物由纸生，亦终将回归为纸；在殷、蠹、褶、浆、烬、曌的六相轮回里，向死而生。</p>
+          <div class="hero-actions">
+            <a class="btn btn-red" href="#world"><span>进入世界</span><i>↘</i></a>
+            <button class="btn btn-line" type="button" data-open-film><span>观看概念短片</span><i>▶</i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-side-note" aria-hidden="true"><span>向死而生</span><i></i><span>透光升华</span></div>
+      <a class="scroll-cue" href="#prologue" aria-label="向下探索"><span>向下启封</span><i></i></a>
+    </section>
+
+    <section class="prologue" id="prologue">
+      <div class="section-shell prologue-grid">
+        <div class="prologue-index reveal">
+          <span class="red-index">00</span>
+          <p>世界<br>自一张纸<br>开始。</p>
+          <small>BEFORE THE FIRST FOLD</small>
+        </div>
+        <div class="prologue-saying reveal">
+          <p class="overline">纸世箴言 / THE FIRST WORD</p>
+          <h2>万物由纸生，<br><em>亦终将回归为纸。</em></h2>
+          <div class="prologue-copy">
+            <p>纸被编织，被蛀出孔洞得以呼吸，被折叠成山脉。死亡化为纸浆，大火留下灰烬，而光穿过孔洞，又赋予它下一次神圣的启示。</p>
+            <p>这不是一个静止的世界。每一次焚毁之后，都有人俯身，把残余的纤维重新织成春天。</p>
+          </div>
+        </div>
+      </div>
+      <div class="prologue-sigil" aria-hidden="true"><span>纸</span></div>
+    </section>
+
+    <section class="chapter world-section" id="world">
+      <div class="section-shell">
+        <header class="chapter-head reveal">
+          <div class="chapter-number"><span>01</span><i></i></div>
+          <div class="chapter-title">
+            <p class="overline">WORLD ARCHITECTURE / 世界档案</p>
+            <h2>六相轮回，<em>万物互生。</em></h2>
+          </div>
+          <p class="chapter-intro">这是一个由纸构成的生态圈。四大族群各司其职，在「大焚毁」与「重建」的宿命中维持脆弱而完整的循环。</p>
+        </header>
+
+        <button class="world-map reveal" id="openMap" type="button" aria-label="放大查看纸世大陆沙盘地图">
+          <img src="assets/Quizbh4NEokQwPxWPrNcT0DOnxh.jpg" alt="纸世大陆沙盘地图" loading="lazy">
+          <span class="map-shade"></span>
+          <span class="map-kicker">THE PAPER CONTINENT · 纸世大陆沙盘</span>
+          <span class="map-title">折叠成山，蛀孔成窟，<br>一线日光贯穿秘境。</span>
+          <span class="map-peek">展开地图 <i>＋</i></span>
+          <span class="map-coordinates">N 31°14′ / E 121°29′ / ARCHIVE 06</span>
+        </button>
+
+        <div class="phase-section">
+          <div class="phase-wheel reveal" id="phaseWheel">
+            <svg class="wheel-lines" viewBox="0 0 560 560" aria-hidden="true">
+              <circle cx="280" cy="280" r="220"></circle>
+              <circle cx="280" cy="280" r="194" stroke-dasharray="2 8"></circle>
+              <circle cx="280" cy="280" r="146"></circle>
+              <path d="M280 34V94M280 466V526M34 280H94M466 280H526M106 106L148 148M412 412L454 454M454 106L412 148M148 412L106 454"></path>
+              <circle cx="280" cy="280" r="6"></circle>
+            </svg>
+            <div class="phase-core" aria-live="polite">
+              <span class="phase-core-en" id="phaseCoreEn">WEAVING</span>
+              <b id="phaseCoreGlyph">殷</b>
+              <span class="phase-core-name" id="phaseCoreName">纤维织生</span>
+            </div>
+            <button class="phase-node active" data-phase="0" type="button" style="--x:50%;--y:2%"><b>殷</b><span>织生</span></button>
+            <button class="phase-node" data-phase="1" type="button" style="--x:91%;--y:28%"><b>蠹</b><span>蛀孔</span></button>
+            <button class="phase-node" data-phase="2" type="button" style="--x:91%;--y:73%"><b>褶</b><span>折叠</span></button>
+            <button class="phase-node" data-phase="3" type="button" style="--x:50%;--y:94%"><b>浆</b><span>化浆</span></button>
+            <button class="phase-node" data-phase="4" type="button" style="--x:9%;--y:73%"><b>烬</b><span>拾灰</span></button>
+            <button class="phase-node" data-phase="5" type="button" style="--x:9%;--y:28%"><b>曌</b><span>透光</span></button>
+          </div>
+
+          <div class="phase-readout reveal">
+            <p class="overline" id="phaseReadoutEn">PHASE 01 / WEAVING</p>
+            <div class="phase-heading"><span id="phaseReadoutGlyph">殷</span><h3 id="phaseReadoutName">纤维织生</h3></div>
+            <p class="phase-copy" id="phaseReadoutCopy">最初的纤维在废墟上重新交叠。织生者将残余纸浆抽成细线，织补焦土，也把新生的嫩芽包裹在温暖的巢穴中。</p>
+            <div class="phase-sequence" aria-hidden="true">
+              <span>01</span><i></i><span>06</span>
+            </div>
+            <p class="phase-note">纤维织生 → 蛀孔透气 → 折叠塑形 → 化浆遗忘 → 拾灰沉淀 → 透光升华。新纸被织成，被啃出孔洞呼吸，被折成山脉，又在灰烬与日光中等待下一次苏醒。</p>
+          </div>
+        </div>
+
+        <div class="dimensions reveal">
+          <div class="dimensions-title">
+            <span>档案分卷</span>
+            <h3>世界的六种切面</h3>
+          </div>
+          <div class="dimension-grid">
+            <details open>
+              <summary><span>01</span><strong>地理</strong><i>＋</i></summary>
+              <p>纸层堆叠成大陆，折痕隆起为山脉，蛀孔贯穿成窟，半透膜封住石窟顶部；浮空纸岛随气流漂移，孔洞之间以脆弱栈道相连。</p>
+            </details>
+            <details>
+              <summary><span>02</span><strong>生物</strong><i>＋</i></summary>
+              <p>殷族织生者、蠹族啃孔者、褶族折痕祭司、曌族透光者四族共生，另有纸芽、纸藤、螺壳兽、岩巨人等纸生生灵彼此依存。</p>
+            </details>
+            <details>
+              <summary><span>03</span><strong>法则</strong><i>＋</i></summary>
+              <p>世界依「六相轮回」运转；纸具备柔软、锋利、泥泞、焦脆、通透五种物理状态，一切地形与器物都取决于纸的当下状态。</p>
+            </details>
+            <details>
+              <summary><span>04</span><strong>材料</strong><i>＋</i></summary>
+              <p>以纸为唯一物质基础，辅以天然纤维、硬纸板、螺旋岩壳、半透明膜与纸浆；这里没有砖瓦与金属，一切皆由纸与纸的衍生物构成。</p>
+            </details>
+            <details>
+              <summary><span>05</span><strong>文化</strong><i>＋</i></summary>
+              <p>文明在「大焚毁」与「重建」的宿命中反复轮回，四族各司其职以防世界闷烧自燃与崩坏；人们敬畏自然，于废墟上耐心重织新纸。</p>
+            </details>
+            <details>
+              <summary><span>06</span><strong>信仰</strong><i>＋</i></summary>
+              <p>相信阳光透过孔洞即是神圣启示；死亡化浆、拾灰沉淀并非终结，而是等待下一次透光升华的轮回。</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter scenes-section" id="scenes">
+      <div class="section-shell">
+        <header class="chapter-head reveal">
+          <div class="chapter-number"><span>02</span><i></i></div>
+          <div class="chapter-title">
+            <p class="overline">FOUR REALMS / 境域图卷</p>
+            <h2>纸的四种居所，<em>四种呼吸。</em></h2>
+          </div>
+          <p class="chapter-intro">四处聚落对应掌握世界循环的族群。每一处地貌，都从纸的物理状态中生长出来。</p>
+        </header>
+        <div class="scene-showcase" id="sceneShowcase"></div>
+      </div>
+    </section>
+
+    <section class="chapter characters-section" id="characters">
+      <div class="section-shell">
+        <header class="chapter-head reveal">
+          <div class="chapter-number"><span>03</span><i></i></div>
+          <div class="chapter-title">
+            <p class="overline">PAPER BEINGS / 纸上生民</p>
+            <h2>被世界折出的形状，<em>也有自己的名字。</em></h2>
+          </div>
+          <p class="chapter-intro">四族生灵与同行者共同生活在这片纸生秘境。点击任意设定图，可查看他们的故事、纹样与色卡。</p>
+        </header>
+
+        <div class="ensemble-grid">
+          <button class="ensemble-card ensemble-main reveal" type="button" data-image="assets/OxEtbEGVRoAYlMx6MhBcc71zndf.jpg" data-caption="四族生灵与守望者群像">
+            <img src="assets/OxEtbEGVRoAYlMx6MhBcc71zndf.jpg" alt="纸世生灵群像：四族生灵与守望者" loading="lazy">
+            <span class="ensemble-shade"></span>
+            <span class="ensemble-label"><i>群像 / ENSEMBLE</i><b>被同一张纸，<br>折成不同的生命。</b></span>
+            <span class="zoom-tag">放大查看 ＋</span>
+          </button>
+          <button class="ensemble-card ensemble-side reveal" type="button" data-image="assets/S7uybRpVdoVtxwxUz4KcAzfFnCd.jpg" data-caption="玩家形象：五名同行者">
+            <img src="assets/S7uybRpVdoVtxwxUz4KcAzfFnCd.jpg" alt="五名玩家同行者设定" loading="lazy">
+            <span class="ensemble-shade"></span>
+            <span class="ensemble-label"><i>同行者 / THE FIVE</i><b>五条路，<br>通往同一个未知。</b></span>
+            <span class="zoom-tag">放大查看 ＋</span>
+          </button>
+        </div>
+
+        <div class="character-toolbar reveal">
+          <p><span id="characterCount">09</span> 位纸上生民</p>
+          <div class="character-filters" role="group" aria-label="按族群筛选角色">
+            <button class="active" type="button" data-filter="all">全部</button>
+            <button type="button" data-filter="殷">殷 · 织生</button>
+            <button type="button" data-filter="蠹">蠹 · 孔息</button>
+            <button type="button" data-filter="褶">褶 · 折形</button>
+            <button type="button" data-filter="无族">无族 · 天观</button>
+          </div>
+        </div>
+
+        <div class="character-grid" id="characterGrid"></div>
+        <p class="section-note reveal">点击人物档案：可切换设定板与线稿，查看性格、背景、种族、技能、武器、服饰、材质纹样与专属色卡。</p>
+      </div>
+    </section>
+
+    <section class="chapter film-section" id="film">
+      <div class="section-shell">
+        <header class="chapter-head reveal">
+          <div class="chapter-number"><span>04</span><i></i></div>
+          <div class="chapter-title">
+            <p class="overline">CONCEPT FILM / 概念影像</p>
+            <h2>当纸开始呼吸，<em>世界便有了声音。</em></h2>
+          </div>
+          <p class="chapter-intro">一部关于纸世六纪的概念短片，走入纸的六相轮回。</p>
+        </header>
+
+        <div class="film-frame reveal" id="filmFrame">
+          <video id="filmVideo" controls playsinline preload="metadata" poster="assets/XwYxbY576oBn9PxHF4acc4aAnRI.jpg">
+            <source src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OfLTbIXMTouacuxFynzcepTvnOQ" type="video/mp4">
+            你的浏览器不支持视频播放。
+          </video>
+          <button class="film-cover" id="filmCover" type="button" aria-label="播放纸世六纪概念短片">
+            <span class="film-poster" aria-hidden="true"></span>
+            <span class="film-cover-copy"><small>概念短片 · CONCEPT FILM</small><b>纸世六纪</b><i>THE SIX PAPER AGES</i></span>
+            <span class="play-seal"><i>▶</i><b>播放影像</b></span>
+            <span class="film-duration">PLAY / 00:00</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="epilogue" id="contact">
+      <div class="epilogue-rings" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="section-shell epilogue-inner">
+        <p class="overline reveal">THE VOID / 启封终章</p>
+        <h2 class="reveal"><span>向死</span><span class="outline">而生</span></h2>
+        <p class="epilogue-copy reveal">纸会被烧尽，字会被遗忘。<br>但只要一线光穿过孔洞，世界就仍会重新开始。</p>
+        <div class="author-card reveal">
+          <div>
+            <p class="overline">原创世界观设计</p>
+            <h3>徐鹤洋 <small>Xu Heyang</small></h3>
+          </div>
+          <p>纸世六纪 · 世界架构 / 场景设计 / 角色设计 / 概念影像</p>
+          <a href="#top" class="back-top">返回卷首 <i>↑</i></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-mark">紙</div>
+    <p>纸世六纪 · 原创纸世世界观设计作品</p>
+    <p>万物由纸生，亦回归为纸。</p>
+    <span>© 2026 PAPER SIX AGES · ARCHIVE 06</span>
+  </footer>
+
+  <div class="modal scene-modal" id="sceneModal" hidden role="dialog" aria-modal="true" aria-labelledby="sceneModalTitle">
+    <button class="modal-close" type="button" data-close-modal aria-label="关闭场景图卷">×</button>
+    <div class="scene-modal-layout">
+      <div class="scene-modal-visual"><img id="sceneModalImage" src="" alt=""></div>
+      <div class="scene-modal-copy">
+        <p class="overline" id="sceneModalIndex">REALM 01</p>
+        <h2 id="sceneModalTitle"></h2>
+        <p class="scene-modal-desc" id="sceneModalDesc"></p>
+        <div class="modal-tags" id="sceneModalTags"></div>
+        <details class="behind-details" open>
+          <summary>创作手记 <i>＋</i></summary>
+          <p id="sceneModalBehind"></p>
+        </details>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal character-modal" id="characterModal" hidden role="dialog" aria-modal="true" aria-labelledby="characterModalName">
+    <button class="modal-close" type="button" data-close-modal aria-label="关闭角色档案">×</button>
+    <div class="character-modal-layout">
+      <div class="character-modal-media">
+        <div class="character-image-tabs" id="characterImageTabs"></div>
+        <div class="character-stage"><img id="characterModalImage" src="" alt=""></div>
+        <p class="character-stage-label" id="characterImageLabel"></p>
+      </div>
+      <div class="character-modal-info">
+        <p class="overline" id="characterModalRole"></p>
+        <h2 id="characterModalName"></h2>
+        <p class="character-modal-sub" id="characterModalSub"></p>
+        <blockquote id="characterSlogan"></blockquote>
+        <div class="character-field-tabs" id="characterFieldTabs"></div>
+        <p class="character-field-value" id="characterFieldValue"></p>
+        <div class="character-colors" id="characterColors"></div>
+        <details class="behind-details" open>
+          <summary>创作手记 <i>＋</i></summary>
+          <p id="characterBehind"></p>
+        </details>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal image-modal" id="imageModal" hidden role="dialog" aria-modal="true" aria-label="查看放大图片">
+    <button class="modal-close" type="button" data-close-modal aria-label="关闭放大图片">×</button>
+    <figure><img id="imageModalImg" src="" alt=""><figcaption id="imageModalCaption"></figcaption></figure>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <div class="noscript">本页面需要启用 JavaScript 才能显示角色档案与场景图卷。</div>
+  </noscript>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
